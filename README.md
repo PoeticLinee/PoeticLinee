@@ -4,7 +4,7 @@
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=10B981&center=true&vCenter=true&width=700&lines=🛡️+Hunting+threats+in+logs;🔍+Writing+detections+mapped+to+MITRE+ATT%26CK;☁️+Automating+cloud+security+with+Terraform+%26+Lambda" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1200&color=10B981&center=true&vCenter=true&width=850&lines=Hunting+threats+in+logs%3BWriting+detections+mapped+to+MITRE+ATT%26CK%3BAutomating+cloud+security+with+Terraform+%26+Lambda" alt="Typing SVG" />
 
 <br /><br />
 
