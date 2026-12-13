@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:10b981&height=220&section=header&text=Przemysław%20Wierzbicki&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20SOC%20Analyst%20%7C%20Detection%20Engineer&descAlignY=58&descSize=20" width="100%" alt="banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:10b981&height=220&section=header&text=Przemysław%20Wierzbicki&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20SOC%20Analyst%20%7C%20Detection%20Engineer&descAlignY=58&descSize=20" width="100%" alt="banner" />
 
-<a href="https://github.com/PoeticLinee">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=10B981&center=true&vCenter=true&width=700&lines=🛡️+Hunting+threats+in+logs;🔍+Writing+detections+mapped+to+MITRE+ATT%26CK;☁️+Automating+cloud+security+with+Terraform+%26+Lambda" alt="Typing SVG" />
-</a>
+<br />
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=10B981&center=true&vCenter=true&width=700&lines=🛡️+Hunting+threats+in+logs;🔍+Writing+detections+mapped+to+MITRE+ATT%26CK;☁️+Automating+cloud+security+with+Terraform+%26+Lambda" alt="Typing SVG" />
+
+<br /><br />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Przemysław_Wierzbicki-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/przemysław-wierzbicki-42b840424/)
 [![Medium](https://img.shields.io/badge/Medium-SOC_Write--ups-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@przemyslaw.wierzbicki)
